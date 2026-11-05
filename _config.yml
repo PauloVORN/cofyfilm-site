@@ -32,6 +32,10 @@ plugins:
 
 defaults:
   - scope:
+      path: "flytop"
+    values:
+      sitemap: false
+  - scope:
       path: ""
     values:
       layout: default

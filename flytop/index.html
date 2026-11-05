@@ -1,0 +1,173 @@
+<title>Cofy Film x Fly Top</title>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="robots" content="noindex,nofollow">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500&family=Lora:ital,wght@0,400;0,500;1,400;1,500&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#F6F2EA; --surface:#EFE9DE; --fg:#1E2420; --muted:#6A6F68; --line:#D9D1C2;
+  --accent:#8A6A3B; --accent-fg:#FFFFFF; --slot:#EAE3D6;
+}
+@media (prefers-color-scheme: dark){
+  :root:not([data-theme="light"]){
+    --bg:#0F1512; --surface:#161E1A; --fg:#EFEAE0; --muted:#9AA39A; --line:#2A342E;
+    --accent:#EBD3B0; --accent-fg:#14100A; --slot:#131B17; color-scheme:dark;
+  }
+}
+:root[data-theme="dark"]{
+  --bg:#0F1512; --surface:#161E1A; --fg:#EFEAE0; --muted:#9AA39A; --line:#2A342E;
+  --accent:#EBD3B0; --accent-fg:#14100A; --slot:#131B17; color-scheme:dark;
+}
+*{box-sizing:border-box}
+html{color-scheme:light}
+body{margin:0}
+img{max-width:100%}
+body{
+  background:var(--bg); color:var(--fg);
+  font-family:"Inter",system-ui,sans-serif; font-weight:400; font-size:16px; line-height:1.6;
+  padding-block:56px 72px;
+  padding-left:max(16px, env(safe-area-inset-left,0px));
+  padding-right:max(16px, env(safe-area-inset-right,0px));
+}
+.wrap{max-width:1040px;margin:0 auto;display:flex;flex-direction:column;gap:72px}
+.eyebrow{font-size:12px;letter-spacing:.22em;text-transform:uppercase;color:var(--muted)}
+h1{font-family:"Lora",Georgia,serif;font-weight:400;font-size:clamp(36px,7vw,68px);line-height:1.08;margin:14px 0 0;text-wrap:balance;letter-spacing:-.01em}
+h1 em{color:var(--accent);font-style:italic}
+.lead{max-width:62ch;color:var(--muted);margin-top:22px;font-size:17px}
+h2{font-family:"Lora",Georgia,serif;font-weight:400;font-size:clamp(24px,4vw,34px);margin:0;text-wrap:balance}
+.sec-head{display:flex;flex-direction:column;gap:8px;margin-bottom:26px}
+.sec-head p{margin:0;color:var(--muted);max-width:60ch}
+.rule{height:1px;background:var(--line);border:0;margin:0}
+
+.main{display:grid;grid-template-columns:minmax(0,300px) minmax(0,1fr);gap:36px;align-items:center}
+.slot{
+  position:relative;aspect-ratio:9/16;border-radius:14px;background:var(--slot);
+  border:1px dashed var(--line);display:flex;align-items:center;justify-content:center;
+  flex-direction:column;gap:10px;color:var(--muted);text-align:center;padding:18px;
+}
+.slot .play{width:54px;height:54px;border-radius:50%;border:1px solid var(--accent);display:grid;place-items:center}
+.slot .play::after{content:"";margin-left:4px;border-left:14px solid var(--accent);border-top:9px solid transparent;border-bottom:9px solid transparent}
+.slot small{font-size:12px;letter-spacing:.14em;text-transform:uppercase}
+.main-text{display:flex;flex-direction:column;gap:16px;min-width:0}
+.main-text h3{font-family:"Lora",Georgia,serif;font-weight:400;font-size:clamp(26px,4vw,40px);margin:0;line-height:1.15}
+.main-text p{margin:0;color:var(--muted);max-width:52ch}
+.btn{
+  align-self:flex-start;display:inline-block;text-decoration:none;
+  background:var(--accent);color:var(--accent-fg);padding:12px 22px;border-radius:999px;
+  font-size:14px;font-weight:500;letter-spacing:.02em;
+}
+.btn.ghost{background:transparent;color:var(--fg);border:1px solid var(--line)}
+.btn:hover{opacity:.9}
+
+.grid{align-items:start;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:28px}
+.card{display:flex;flex-direction:column;gap:14px;min-width:0}
+.frame{border-radius:14px;overflow:hidden;background:#000;border:1px solid var(--line)}
+.frame video{display:block;width:100%;height:auto;background:#000}
+.card h3{margin:0;font-family:"Lora",Georgia,serif;font-weight:400;font-size:22px}
+.card p{margin:0;color:var(--muted);font-size:15px}
+.tag{font-size:11px;letter-spacing:.18em;text-transform:uppercase;color:var(--accent)}
+.card.wide{grid-column:span 2}
+@media (max-width:640px){ .card.wide{grid-column:auto} .main{grid-template-columns:1fr} .slot{max-width:300px} }
+
+.note{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:26px 28px;display:flex;flex-direction:column;gap:12px}
+.note p{margin:0;max-width:64ch}
+footer{color:var(--muted);font-size:14px;display:flex;flex-wrap:wrap;gap:20px 40px;justify-content:space-between;border-top:1px solid var(--line);padding-top:28px}
+.f-brand span{font-size:13px}
+.f-links{display:flex;flex-direction:column;gap:6px;min-width:0}
+.f-links a{color:var(--fg);text-decoration:none;border-bottom:1px solid var(--line);align-self:flex-start;overflow-wrap:anywhere}
+.f-links a:hover{color:var(--accent)}
+</style>
+
+<div class="wrap">
+  <header>
+    <div class="eyebrow">Cofy Film &nbsp;·&nbsp; Material para a Fly Top Viagens</div>
+    <h1>Imagem em <em>movimento</em>, do bruto à entrega final.</h1>
+    <p class="lead">Selecionamos aqui o trabalho que melhor conversa com o que a Fly Top procura: vídeo de moda e de viagem, com ritmo, e edições com lettering e animação. Tudo no celular ou no computador, sem baixar nada.</p>
+  </header>
+
+  <section>
+    <div class="main">
+      <div class="frame"><video controls playsinline preload="metadata" poster="travellers-poster.jpg" src="travellers.mp4"></video></div>
+      <div class="main-text">
+        <div class="tag">Zinzane · Fashion film · 2 min</div>
+        <h3>Travellers, Inverno 2023</h3>
+        <p>Vídeo de moda, exatamente como foi entregue ao cliente. Um bom ponto de partida para avaliar direção, fotografia e ritmo.</p>
+        <a class="btn" href="https://drive.google.com/file/d/1t7j4IohmeHe_KItXvGHwAnu_pPQFCPvT/view" target="_blank" rel="noopener">Ver em alta qualidade no Drive</a>
+      </div>
+    </div>
+  </section>
+
+  <hr class="rule">
+
+  <section>
+    <div class="sec-head">
+      <div class="tag">Fashion film</div>
+      <h2>Moda, com ritmo e direção</h2>
+      <p>Filmes verticais para marcas de moda, finalizados e entregues.</p>
+    </div>
+    <div class="grid">
+      <article class="card">
+        <div class="frame"><video controls playsinline preload="metadata" poster="zinzane-poster.jpg" src="zinzane.mp4"></video></div>
+        <div><div class="tag">Zinzane</div>
+          <h3>Moda em estúdio, no tempo da música</h3></div>
+        <p>Cortes sincronizados com a trilha: cinco entradas rápidas no começo e um look novo a cada frase.</p>
+      </article>
+      <article class="card">
+        <div class="frame"><video controls playsinline preload="metadata" poster="ohbeach-poster.jpg" src="ohbeach.mp4"></video></div>
+        <div><div class="tag">Oh Beach</div>
+          <h3>Verão 26, na luz da praia</h3></div>
+      </article>
+      <article class="card">
+        <div class="frame"><video controls playsinline preload="metadata" poster="alma-poster.jpg" src="alma.mp4"></video></div>
+        <div><div class="tag">Atlântica</div>
+          <h3>Alma Colorida, no Rio</h3></div>
+      </article>
+    </div>
+  </section>
+
+  <hr class="rule">
+
+  <section>
+    <div class="sec-head">
+      <div class="tag">Exemplos de aplicações</div>
+      <h2>O mesmo material, com outra edição</h2>
+      <p>Vídeo que entregamos bruto, agora com uma edição simulada: lettering, interface e animação sobre a gravação original. Serve de referência do que é possível.</p>
+    </div>
+    <div class="grid">
+      <article class="card wide">
+        <div class="frame"><video controls playsinline preload="metadata" poster="marcio-poster.jpg" src="marcio-exercicio.mp4"></video></div>
+        <div><div class="tag">Lettering e interface · 16:9</div>
+          <h3>Márcio Garcia, reserva de última hora</h3></div>
+        <p>Lettering que passa por trás do Márcio, interface de reserva em vidro com relevo e encerramento com chamada.</p>
+      </article>
+    </div>
+  </section>
+
+  <hr class="rule">
+
+  <section>
+    <div class="sec-head">
+      <h2>Mais trabalhos</h2>
+    </div>
+    <div class="grid">
+      <article class="card">
+        <div class="frame"><video controls playsinline preload="metadata" poster="drone-poster.jpg" src="drone.mp4"></video></div>
+        <div><div class="tag">Drone</div><h3>Reel</h3></div>
+        <a class="btn ghost" href="https://drive.google.com/file/d/15SX8YyxlIwdorr0OIG1KaDP0caSLWCrs/view" target="_blank" rel="noopener">Ver em alta qualidade no Drive</a>
+      </article>
+      <article class="card">
+        <div class="frame"><video controls playsinline preload="metadata" poster="dinos-poster.jpg" src="dinos.mp4"></video></div>
+        <div><div class="tag">Institucional</div><h3>Terra dos Dinos, com Márcio Garcia</h3></div>
+      </article>
+    </div>
+  </section>
+
+  <footer>
+    <div class="f-brand">Cofy Film Produção Audiovisual<br><span>Rio de Janeiro</span></div>
+    <nav class="f-links">
+      <a href="https://instagram.com/paulohlimaoficial" target="_blank" rel="noopener">Instagram @paulohlimaoficial</a>
+      <a href="https://cofyfilm.com.br" target="_blank" rel="noopener">cofyfilm.com.br</a>
+      <a href="https://paulohlima.com.br" target="_blank" rel="noopener">paulohlima.com.br</a>
+    </nav>
+  </footer>
+</div>
