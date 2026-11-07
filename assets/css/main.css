@@ -660,3 +660,7 @@ footer.site-footer {
   footer.site-footer { padding: 3rem 1.5rem 2rem; }
   .footer-nav a, .footer-contact a, .copyright { font-size: .7rem; }
 }
+
+/* Sem arrastar nem menu de salvar ao segurar (iOS) em fotos e vídeos */
+img, video{ -webkit-user-drag:none; -webkit-touch-callout:none; }
+img{ user-select:none; -webkit-user-select:none; }
