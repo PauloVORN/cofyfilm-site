@@ -5,12 +5,22 @@ description: Registro de interiores, fachadas e empreendimentos imobiliários no
 permalink: /arquitetura/
 image: /assets/img/arquitetura/fotografia-arquitetura-panoramica-piscina-fachada-rio-de-janeiro.jpg
 service_type: Fotografia de arquitetura
+topo:
+  h1: "Fotografia de arquitetura no Rio de Janeiro"
+  texto: "Interiores, fachadas e empreendimentos imobiliários."
+  foto: "/assets/img/arquitetura/fotografia-arquitetura-loft-pe-direito-duplo-rio-de-janeiro"
+  pos: "50% 55%"
+  alt: "Sala com pé-direito duplo integrada à mata"
+  botao: "Pedir orçamento"
+  mensagem: "Olá, vim pelo site da Cofy Film e gostaria de um orçamento para fotografia de arquitetura."
+  botao2: "Ver fotos"
+  link2: "#fotos"
 ---
 
-<div class="page-intro">
-  <p class="eyebrow">02 · Serviços</p>
-  <h1>Fotografia de arquitetura no Rio de Janeiro</h1>
-  <p class="subheadline">Registro de interiores, fachadas e empreendimentos imobiliários.</p>
+{% include topo.html %}
+
+<div id="fotos" class="fotos">
+{% include gallery.html folder="arquitetura" %}
 </div>
 
 <div class="page-body">
@@ -23,8 +33,6 @@ service_type: Fotografia de arquitetura
   </div>
 </div>
 
-{% include case-capa.html folder="arquitetura" %}
-{% include gallery.html folder="arquitetura" skip_capa=true %}
 
 <div class="page-body">
   <h2>Vídeo</h2>

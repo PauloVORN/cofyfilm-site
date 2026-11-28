@@ -14,24 +14,26 @@ redirect_from:
   - /portfolio/institucional/1326590-h2lac-2023-by-new-energyevents/
   - /portfolio/shooting-de-moda/1327193-terra-dos-dinos-miguel-pereira/
   - /portfolio/comercial/713914-teaser-apresentacao-clinica-de-estetica/
+topo:
+  h1: "Vídeo institucional no Rio de Janeiro"
+  texto: "O vídeo que apresenta sua empresa como um todo."
+  foto: "/assets/img/video-posters/capa-video-drone-reel-cofy-film-rio-de-janeiro"
+  simples: true
+  pos: "60% 55%"
+  pos_cel: "70% 50%"
+  alt: "Captação aérea de residência ao entardecer no Rio de Janeiro"
+  botao: "Pedir orçamento"
+  mensagem: "Olá, vim pelo site da Cofy Film e gostaria de um orçamento para vídeo institucional."
+  botao2: "Ver vídeos"
+  link2: "#videos"
 ---
 
-<div class="page-intro">
-  <p class="eyebrow">04 · Serviços</p>
-  <h1>Vídeo institucional no Rio de Janeiro</h1>
-  <p class="subheadline">O vídeo que apresenta sua empresa como um todo.</p>
-</div>
-
-<div class="page-body">
-  <p>Um vídeo institucional junta gente, espaço físico e um pouco da história da empresa numa peça só. Serve pra abrir uma reunião comercial, apresentar a empresa num evento, ou ficar fixado no site.</p>
-  <p>Produzimos do zero: gravação, entrevista com liderança, imagens da estrutura, captação aérea quando o projeto pede.</p>
-  <p>Um vídeo pra evento pede um ritmo. Um vídeo pro site institucional pede outro. A gente ajusta pra cada caso.</p>
-</div>
+{% include topo.html %}
 
 <!-- Vídeos hospedados no Cloudflare R2 (bucket cofyfilm-videos, acesso
      público via r2.dev). Fora do repositório do site propositalmente
      (ver .gitignore) — arquivos grandes demais pro GitHub Pages. -->
-<div class="video-grid">
+<div class="video-grid" id="videos">
   <div class="video-card">
     <div class="video-embed">
       <video controlsList="nodownload noremoteplayback" disablePictureInPicture src="https://pub-29780baa42954c7a9457dbe4f11861b9.r2.dev/drone-reel-cofy-film-rio-de-janeiro.mp4" poster="{{ '/assets/img/video-posters/capa-video-drone-reel-cofy-film-rio-de-janeiro.jpg' | relative_url }}" controls playsinline preload="metadata"></video>
@@ -56,6 +58,12 @@ redirect_from:
     </div>
     <p class="video-caption">Nortec Química — Micofenolato de Sódio</p>
   </div>
+</div>
+
+<div class="page-body">
+  <p>Um vídeo institucional junta gente, espaço físico e um pouco da história da empresa numa peça só. Serve pra abrir uma reunião comercial, apresentar a empresa num evento, ou ficar fixado no site.</p>
+  <p>Produzimos do zero: gravação, entrevista com liderança, imagens da estrutura, captação aérea quando o projeto pede.</p>
+  <p>Um vídeo pra evento pede um ritmo. Um vídeo pro site institucional pede outro. A gente ajusta pra cada caso.</p>
 </div>
 
 <div class="cta-block">

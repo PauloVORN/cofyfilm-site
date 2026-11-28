@@ -7,12 +7,23 @@ image: /assets/img/industrial/fotografia-industrial-bobinas-cabo-guindaste-front
 service_type: Fotografia industrial
 redirect_from:
   - /portfolio/institucional/1179752-acompanhamento_de_obra_nortec/
+topo:
+  h1: "Fotografia industrial no Rio de Janeiro"
+  texto: "Operações, plantas e estruturas físicas, para relatório, apresentação e comunicação."
+  foto: "/assets/img/industrial/fotografia-industrial-operador-controle-remoto-guindaste-rio-de-janeiro"
+  pos: "70% 40%"
+  pos_cel: "84% 50%"
+  alt: "Operador comandando guindaste no porto"
+  botao: "Pedir orçamento"
+  mensagem: "Olá, vim pelo site da Cofy Film e gostaria de um orçamento para fotografia industrial."
+  botao2: "Ver fotos"
+  link2: "#fotos"
 ---
 
-<div class="page-intro">
-  <p class="eyebrow">03 · Serviços</p>
-  <h1>Fotografia industrial no Rio de Janeiro</h1>
-  <p class="subheadline">Registro técnico de operações, plantas e estruturas físicas.</p>
+{% include topo.html %}
+
+<div id="fotos" class="fotos">
+{% include gallery.html folder="industrial" %}
 </div>
 
 <div class="page-body">
@@ -25,8 +36,6 @@ redirect_from:
   </div>
 </div>
 
-{% include case-capa.html folder="industrial" %}
-{% include gallery.html folder="industrial" skip_capa=true %}
 
 <div class="cta-block">
   {% include whatsapp-cta.html text="Olá, vim pelo site da Cofy Film e gostaria de um orçamento para fotografia industrial." label="Solicitar orçamento para fotografia industrial" %}

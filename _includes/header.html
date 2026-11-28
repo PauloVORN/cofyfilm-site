@@ -5,13 +5,15 @@
     <span></span><span></span>
   </label>
   <ul class="nav-links">
-    <li><a href="{{ '/' | relative_url }}" {% if page.url == '/' %}class="active"{% endif %}>Home</a></li>
-    <li><a href="{{ '/retratos-e-equipes/' | relative_url }}" {% if page.url contains 'retratos' %}class="active"{% endif %}>Retratos e Equipes</a></li>
-    <li><a href="{{ '/arquitetura/' | relative_url }}" {% if page.url contains 'arquitetura' %}class="active"{% endif %}>Arquitetura</a></li>
-    <li><a href="{{ '/industria/' | relative_url }}" {% if page.url contains 'industria' %}class="active"{% endif %}>Indústria</a></li>
-    <li><a href="{{ '/institucional/' | relative_url }}" {% if page.url contains 'institucional' %}class="active"{% endif %}>Institucional</a></li>
+    <li><a href="{{ '/retratos-e-equipes/' | relative_url }}" {% if page.url contains 'retratos' %}class="active"{% endif %}>Equipes</a></li>
     <li><a href="{{ '/eventos/' | relative_url }}" {% if page.url contains 'eventos' %}class="active"{% endif %}>Eventos</a></li>
-    <li><a href="{{ '/contato/' | relative_url }}" class="nav-cta">Contato</a></li>
+    <li><a href="{{ '/industria/' | relative_url }}" {% if page.url contains 'industria' %}class="active"{% endif %}>Indústria</a></li>
+    <li><a href="{{ '/institucional/' | relative_url }}" {% if page.url contains 'institucional' %}class="active"{% endif %}>Vídeo</a></li>
+    <li><a href="{{ '/arquitetura/' | relative_url }}" {% if page.url contains 'arquitetura' %}class="active"{% endif %}>Arquitetura</a></li>
+    <li><a href="{{ '/portfolio/' | relative_url }}" {% if page.url contains 'portfolio' %}class="active"{% endif %}>Portfólio</a></li>
+    <li><a href="{{ '/contato/' | relative_url }}" {% if page.url contains 'contato' %}class="active"{% endif %}>Contato</a></li>
+    <li><a href="{{ '/en/' | relative_url }}" hreflang="en" lang="en" title="English">EN</a></li>
   </ul>
+  <a class="nav-orcar" href="https://wa.me/{{ site.whatsapp }}?text={{ 'Olá, vim pelo site da Cofy Film e gostaria de um orçamento.' | url_encode | replace: '+', '%20' }}" target="_blank" rel="noopener">Pedir orçamento</a>
   <label for="nav-toggle" class="nav-toggle-overlay" aria-hidden="true"></label>
 </nav>

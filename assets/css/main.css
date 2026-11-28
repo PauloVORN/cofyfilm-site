@@ -2,10 +2,11 @@
 :root {
   --bk: #1A1714;   /* fundo principal */
   --ash: #2E2B28;  /* fundo secundário, hover de card */
-  --co: #8C7B6E;   /* texto terciário, bordas discretas */
+  --em2: #E3A878;  /* accent claro, para texto sobre foto */
+  --co: #B3A396;   /* texto terciário, bordas discretas */
   --em: #C4865A;   /* accent, usar com moderação */
   --ch: #F0EBE3;   /* texto principal */
-  --ch5: rgba(240, 235, 227, .55);
+  --ch5: rgba(240, 235, 227, .8);
   --co15: rgba(140, 123, 110, .15);
   --sans: 'Helvetica Neue', Helvetica, Arial, sans-serif;
   --serif: 'Cormorant Garamond', Georgia, serif;
@@ -19,7 +20,7 @@ body {
   background: var(--bk);
   color: var(--ch);
   font-family: var(--serif);
-  font-size: 1.1rem;
+  font-size: 1.22rem;
   line-height: 1.65;
   overflow-x: hidden;
   -webkit-font-smoothing: antialiased;
@@ -53,7 +54,8 @@ nav.site-header {
   display: flex;
   justify-content: space-between;
   align-items: center;
-  background: linear-gradient(to bottom, rgba(26, 23, 20, .9), transparent);
+  background: linear-gradient(to bottom, rgba(18, 15, 13, .94) 0%, rgba(18, 15, 13, .72) 60%, transparent 100%);
+  text-shadow: 0 1px 6px rgba(0, 0, 0, .6);
 }
 
 .nav-logo {
@@ -69,27 +71,26 @@ nav.site-header {
 .nav-links {
   list-style: none;
   display: flex;
-  gap: 2.2rem;
+  gap: 1.6rem;
   align-items: center;
+  margin-left: auto;
+  margin-right: 1.8rem;
 }
 
 .nav-links a {
   font-family: var(--sans);
-  font-size: .6rem;
-  letter-spacing: .2em;
+  font-size: .74rem;
+  letter-spacing: .12em;
   text-transform: uppercase;
-  color: var(--ch5);
+  color: var(--ch);
   text-decoration: none;
   transition: color .3s ease;
 }
 
 .nav-links a:hover, .nav-links a.active { color: var(--em); text-decoration: none; }
 
-.nav-links a.nav-cta {
-  color: var(--em);
-  border: 1px solid var(--em);
-  padding: .5rem 1rem;
-}
+.nav-orcar { font-family: var(--sans); font-weight: 700; font-size: .72rem; letter-spacing: .08em; text-transform: uppercase; background: var(--em); color: var(--bk); padding: .75rem 1.1rem; white-space: nowrap; }
+.nav-orcar:hover { text-decoration: none; color: var(--bk); opacity: .85; }
 
 .nav-toggle { display: none; }
 .nav-toggle-label { display: none; cursor: pointer; z-index: 501; padding: 12px; margin: -12px; }
@@ -103,8 +104,10 @@ nav.site-header {
   transition: all .3s ease;
 }
 
-@media (max-width: 900px) {
-  nav.site-header { padding: 1.25rem 1.5rem; }
+@media (max-width: 1150px) {
+  nav.site-header { padding: 1rem 1.25rem; gap: 1.2rem; }
+  .nav-orcar { order: 2; margin-left: auto; position: relative; z-index: 501; padding: .6rem .8rem; font-size: .66rem; text-shadow: none; }
+  .nav-toggle-label { order: 3; }
   .nav-toggle-label { display: block; }
   .nav-links {
     display: none;
@@ -118,7 +121,8 @@ nav.site-header {
     border-bottom: 1px solid var(--co15);
     z-index: 500;
   }
-  .nav-links a { font-size: .7rem; }
+  .nav-links { margin: 0; }
+  .nav-links a { font-size: .85rem; }
   .nav-toggle:checked ~ .nav-links { display: flex; }
 
   .nav-toggle-overlay {
@@ -135,147 +139,57 @@ nav.site-header {
    da Home usa .hero-eyebrow, com layout próprio, ver abaixo) */
 .eyebrow {
   font-family: var(--sans);
-  font-size: .65rem;
+  font-size: .74rem;
   letter-spacing: .4em;
   text-transform: uppercase;
   color: var(--em);
   margin-bottom: 1.6rem;
 }
 
-/* ---------- Hero (Home) — mecânica emprestada do vorsk-landing-v2 ---------- */
-@keyframes heroFadeUp { from { opacity: 0; transform: translateY(24px) } to { opacity: 1; transform: translateY(0) } }
-@keyframes heroFadeIn { from { opacity: 0 } to { opacity: 1 } }
-@keyframes focusPull { from { filter: blur(3px); transform: translateY(12px) } to { filter: blur(0); transform: translateY(0) } }
-@keyframes drawLine { from { transform: scaleX(0) } to { transform: scaleX(1) } }
-@keyframes drawLineFromLeft { from { width: 0 } to { width: 30px } }
-@keyframes pulseLine { 0%, 100% { opacity: .15; transform: scaleX(.6) } 50% { opacity: .5; transform: scaleX(1) } }
-@keyframes pulseDot { 0%, 100% { opacity: 0; transform: translateX(-50%) scale(.5) } 50% { opacity: .4; transform: translateX(-50%) scale(1) } }
-@keyframes scanDown { 0% { transform: translateY(-2vh) } 100% { transform: translateY(102vh) } }
-@keyframes breathe { 0%, 100% { opacity: .4 } 50% { opacity: .7 } }
+/* ---------- Topo com foto (primeira tela) ---------- */
+.topo { position: relative; min-height: 88vh; min-height: 88svh; display: flex; align-items: flex-end; overflow: hidden; }
+.topo-foto, .topo-foto img { position: absolute; inset: 0; width: 100%; height: 100%; }
+.topo-foto img { object-fit: cover; object-position: var(--pos, 50% 50%); }
+.topo-veu { position: absolute; inset: 0; background: linear-gradient(90deg, rgba(16, 13, 11, .9) 0%, rgba(16, 13, 11, .6) 40%, rgba(16, 13, 11, 0) 68%), linear-gradient(0deg, rgba(16, 13, 11, .55) 0%, rgba(16, 13, 11, 0) 40%); }
+.topo-texto { position: relative; z-index: 2; max-width: 660px; padding: 7rem 3rem 3rem; display: flex; flex-direction: column; gap: 1.1rem; text-shadow: 0 1px 14px rgba(0, 0, 0, .45); }
+.topo-olho { font-family: var(--sans); font-weight: 700; font-size: .78rem; line-height: 1.5; letter-spacing: .18em; text-transform: uppercase; color: var(--em2); }
+.topo-titulo { font-family: var(--serif); font-weight: 600; font-size: clamp(2.2rem, 4.6vw, 4rem); line-height: 1.04; color: var(--ch); }
+.topo-titulo em { font-weight: 500; font-style: italic; color: var(--em2); }
+.topo-sub { font-family: var(--sans); font-size: 1.05rem; line-height: 1.55; color: var(--ch); }
+.topo-botoes { display: flex; flex-wrap: wrap; gap: .75rem; text-shadow: none; }
+.topo-botoes .cta-whatsapp, .topo-botoes .btn-outline { font-weight: 700; letter-spacing: .08em; font-size: .8rem; padding: 1rem 1.6rem; }
+.topo-botoes .btn-outline { color: var(--ch); border-color: var(--ch); background: rgba(26, 23, 20, .45); }
+.topo-botoes .btn-outline:hover { background: var(--ch); color: var(--bk); }
+.topo-clientes { font-family: var(--sans); font-size: .74rem; letter-spacing: .14em; text-transform: uppercase; color: #CFC6BA; }
 
-.hero {
-  min-height: 100vh;
-  min-height: 100svh;
-  display: flex;
-  flex-direction: column;
-  justify-content: flex-end;
-  padding: 0 4rem 5rem;
-  position: relative;
-  overflow: hidden;
-}
-
-.hero-bg {
-  position: absolute;
-  inset: 0;
-  background:
-    linear-gradient(to bottom, transparent 30%, var(--bk) 100%),
-    linear-gradient(135deg, #2a2420 0%, var(--bk) 40%, #0f0d0b 100%);
-  z-index: 0;
-}
-
-/* Moldura de viewfinder com cantos que se desenham na entrada */
-.hero-vf { position: absolute; top: 5rem; left: 3rem; right: 3rem; bottom: 3rem; z-index: 1; pointer-events: none; }
-.hero-vf-border { position: absolute; inset: 0; border: 1px solid rgba(240, 235, 227, .03); }
-
-.vf-corner { position: absolute; overflow: hidden; }
-.vf-corner-h, .vf-corner-v { position: absolute; background: rgba(196, 134, 90, .2); }
-.vf-corner--tl { top: 0; left: 0; width: 24px; height: 24px; }
-.vf-corner--tl .vf-corner-h { top: 0; left: 0; width: 24px; height: 1px; transform-origin: left; animation: drawLine 1.5s ease .5s both; }
-.vf-corner--tl .vf-corner-v { top: 0; left: 0; width: 1px; height: 24px; transform-origin: top; animation: drawLine 1.5s ease .7s both; }
-.vf-corner--tr { top: 0; right: 0; width: 24px; height: 24px; }
-.vf-corner--tr .vf-corner-h { top: 0; right: 0; width: 24px; height: 1px; transform-origin: right; animation: drawLine 1.5s ease .6s both; }
-.vf-corner--tr .vf-corner-v { top: 0; right: 0; width: 1px; height: 24px; transform-origin: top; animation: drawLine 1.5s ease .8s both; }
-.vf-corner--bl { bottom: 0; left: 0; width: 24px; height: 24px; }
-.vf-corner--bl .vf-corner-h { bottom: 0; left: 0; width: 24px; height: 1px; transform-origin: left; animation: drawLine 1.5s ease .7s both; }
-.vf-corner--bl .vf-corner-v { bottom: 0; left: 0; width: 1px; height: 24px; transform-origin: bottom; animation: drawLine 1.5s ease .9s both; }
-.vf-corner--br { bottom: 0; right: 0; width: 24px; height: 24px; }
-.vf-corner--br .vf-corner-h { bottom: 0; right: 0; width: 24px; height: 1px; transform-origin: right; animation: drawLine 1.5s ease .8s both; }
-.vf-corner--br .vf-corner-v { bottom: 0; right: 0; width: 1px; height: 24px; transform-origin: bottom; animation: drawLine 1.5s ease 1s both; }
-
-/* Linha de precisão pulsante no rodapé do hero */
-.hero-pulse-line { position: absolute; bottom: 0; left: 0; right: 0; height: 1px; z-index: 2; }
-.hero-pulse-line::before { content: ''; position: absolute; left: 0; right: 0; height: 1px; background: linear-gradient(90deg, transparent, var(--em), transparent); animation: pulseLine 4s ease-in-out infinite; }
-.hero-pulse-line::after { content: ''; position: absolute; left: 50%; top: -3px; width: 6px; height: 6px; border: 1px solid var(--em); border-radius: 50%; transform: translateX(-50%); opacity: 0; animation: pulseDot 4s ease-in-out infinite; }
-
-/* Scan lento */
-.hero-scan { position: absolute; top: 0; left: 0; right: 0; height: 1px; background: linear-gradient(90deg, transparent 20%, rgba(196, 134, 90, .08) 50%, transparent 80%); z-index: 2; pointer-events: none; animation: scanDown 8s linear infinite; will-change: transform; }
-
-/* Light leak */
-.hero-leak { position: absolute; top: -20%; right: -10%; width: 50vw; height: 50vh; background: radial-gradient(ellipse, rgba(196, 134, 90, .05) 0%, transparent 70%); z-index: 1; pointer-events: none; filter: blur(60px); animation: breathe 6s ease-in-out infinite; }
-
-.hero-content { position: relative; z-index: 10; animation: focusPull 2s ease both; }
-
-.hero-eyebrow {
-  font-family: var(--sans);
-  font-size: .55rem;
-  letter-spacing: .4em;
-  text-transform: uppercase;
-  color: var(--co);
-  margin-bottom: 2rem;
-  display: flex;
-  align-items: center;
-  gap: 1rem;
-  opacity: 0;
-  animation: heroFadeIn 1.5s ease .3s both;
-}
-.hero-eyebrow::before { content: ''; width: 30px; height: 1px; background: var(--em); animation: drawLineFromLeft 1.2s ease .6s both; }
-
-.hero-title {
-  font-family: var(--sans);
-  font-weight: 200;
-  font-size: clamp(2.5rem, 6vw, 4.5rem);
-  line-height: 1.15;
-  letter-spacing: .02em;
-  color: var(--ch);
-  margin-bottom: 3rem;
-}
-.hero-title em { font-family: var(--serif); font-weight: 300; font-style: italic; color: var(--em); }
-
-.hero-bottom {
-  display: flex;
-  justify-content: space-between;
-  align-items: flex-end;
-  flex-wrap: wrap;
-  gap: 2rem;
-  opacity: 0;
-  animation: heroFadeUp 1.2s ease .7s both;
-}
-
-.hero-sub-group { max-width: 420px; }
-
-.hero-cred {
-  font-family: var(--sans);
-  font-size: .68rem;
-  letter-spacing: .1em;
-  color: var(--co);
-  margin-top: .6rem;
-}
-
-.hero-sub {
-  font-family: var(--serif);
-  font-size: 1.1rem;
-  font-style: italic;
-  color: var(--co);
-  line-height: 1.7;
-  max-width: 420px;
-}
-
-.hero-ctas { display: flex; flex-wrap: wrap; gap: 1rem; }
+/* Grade de retratos (Equipes) */
+.topo--grade { display: grid; grid-template-columns: 44% 56%; grid-template-rows: minmax(0, 1fr); height: 92vh; height: 92svh; min-height: 560px; }
+.topo--grade .topo-texto { grid-column: 1; grid-row: 1; align-self: center; padding: 5rem 2.5rem 1rem 3rem; text-shadow: none; }
+.topo-grade { grid-column: 2; grid-row: 1; display: grid; grid-template-columns: repeat(3, 1fr); grid-template-rows: repeat(2, minmax(0, 1fr)); gap: 4px; min-height: 0; margin-top: 5.2rem; }
+.topo-grade picture { display: block; min-height: 0; overflow: hidden; }
+.topo-grade img { width: 100%; height: 100%; object-fit: cover; object-position: 50% 18%; }
 
 @media (max-width: 900px) {
-  /* Sem min-height:100vh: a altura da hero passa a seguir o conteúdo, não
-     a tela do aparelho — evita o vão vazio gigante entre a moldura e o
-     título em telas mais altas (o hero antigo ficava "esticado" e o texto,
-     ancorado embaixo, sobrava um buraco enorme no meio). */
-  .hero { min-height: auto; justify-content: flex-start; padding: 7rem 1.5rem 3.5rem; }
-  .hero-vf { top: 5rem; left: 1.25rem; right: 1.25rem; bottom: 1.25rem; }
-  .hero-title { font-size: clamp(2rem, 10vw, 3.2rem); }
-  /* No mobile a lista de serviços não tem link (os links reais estão no
-     menu hambúrguer) e só ocupava 3 linhas quebradas sem função — some
-     aqui, fica só no desktop onde cabe numa linha só e funciona como
-     contexto discreto acima do título. */
-  .hero-eyebrow { display: none; }
+  .topo { min-height: 90vh; min-height: 90svh; }
+  .topo-veu { background: linear-gradient(0deg, rgba(16, 13, 11, .96) 0%, rgba(16, 13, 11, .8) 34%, rgba(16, 13, 11, 0) 60%); }
+  .topo-foto img { object-position: var(--pos-cel, 50% 50%); }
+  .topo-texto { padding: 6rem 1.25rem 1.5rem; gap: .85rem; max-width: none; }
+  .topo-olho { font-size: .68rem; }
+  .topo-titulo { font-size: clamp(1.9rem, 8.6vw, 2.9rem); }
+  .topo-sub { font-size: .95rem; }
+  .topo-botoes > * { flex: 1; text-align: center; white-space: nowrap; }
+  .topo-clientes { font-size: .64rem; }
+  .topo--grade { display: flex; flex-direction: column; height: auto; min-height: 0; }
+  .topo-grade { margin-top: 4.2rem; height: 44vh; height: 44svh; flex: none; order: 1; }
+  .topo--grade .topo-texto { order: 2; padding: 1.1rem 1.25rem 1.5rem; gap: .7rem; }
+  .topo--grade .topo-titulo { font-size: clamp(1.7rem, 7.6vw, 2.6rem); }
 }
+@media (max-width: 900px) and (max-height: 740px) {
+  .topo--grade .topo-sub, .topo-clientes { display: none; }
+}
+
+.fotos { scroll-margin-top: 5rem; padding-top: .5rem; }
+#videos, #services { scroll-margin-top: 5rem; }
 
 /* ---------- CTA WhatsApp ---------- */
 .cta-whatsapp {
@@ -353,14 +267,14 @@ nav.site-header {
 
 .service-num {
   font-family: var(--sans);
-  font-size: .6rem;
+  font-size: .72rem;
   letter-spacing: .2em;
   color: var(--em);
   margin-bottom: 1.2rem;
 }
 
 .service-card h3 { font-weight: 400; font-size: 1.35rem; margin-bottom: .8rem; }
-.service-card .service-desc { color: var(--ch5); font-size: .95rem; line-height: 1.5; }
+.service-card .service-desc { color: var(--ch5); font-size: 1.08rem; line-height: 1.5; }
 
 .services-grid--5 { grid-template-columns: repeat(5, 1fr); }
 
@@ -384,10 +298,10 @@ nav.site-header {
 }
 
 .logos img {
-  max-height: 48px;
+  max-height: 52px;
   width: auto;
-  filter: grayscale(1) brightness(1.5);
-  opacity: .55;
+  filter: grayscale(1) brightness(1.7);
+  opacity: .85;
   transition: filter .3s ease, opacity .3s ease;
 }
 
@@ -463,7 +377,7 @@ nav.site-header {
 
 .case-capa figcaption {
   font-family: var(--sans);
-  font-size: .6rem;
+  font-size: .72rem;
   letter-spacing: .2em;
   text-transform: uppercase;
   color: var(--co);
@@ -568,7 +482,7 @@ nav.site-header {
 
 .video-caption {
   font-family: var(--sans);
-  font-size: .6rem;
+  font-size: .72rem;
   letter-spacing: .2em;
   text-transform: uppercase;
   color: var(--co);
@@ -580,7 +494,7 @@ nav.site-header {
 
 .sobre-foto figcaption {
   font-family: var(--sans);
-  font-size: .6rem;
+  font-size: .72rem;
   letter-spacing: .2em;
   text-transform: uppercase;
   color: var(--co);
@@ -625,7 +539,7 @@ footer.site-footer {
 
 .footer-nav a {
   font-family: var(--sans);
-  font-size: .6rem;
+  font-size: .72rem;
   letter-spacing: .2em;
   text-transform: uppercase;
   color: var(--ch5);
@@ -641,7 +555,7 @@ footer.site-footer {
 }
 .footer-contact a {
   font-family: var(--sans);
-  font-size: .6rem;
+  font-size: .72rem;
   letter-spacing: .2em;
   text-transform: uppercase;
   color: var(--co);
@@ -650,7 +564,7 @@ footer.site-footer {
 
 .copyright {
   font-family: var(--sans);
-  font-size: .6rem;
+  font-size: .72rem;
   letter-spacing: .15em;
   text-transform: uppercase;
   color: var(--co);
@@ -664,3 +578,28 @@ footer.site-footer {
 /* Sem arrastar nem menu de salvar ao segurar (iOS) em fotos e vídeos */
 img, video{ -webkit-user-drag:none; -webkit-touch-callout:none; }
 img{ user-select:none; -webkit-user-select:none; }
+
+/* Home: próxima seção aparece mais cedo */
+.topo + .services { padding-top: 3.5rem; border-top: 0; }
+
+/* Portfólio: título curto, fotos já na primeira tela */
+.page-intro--curto { padding: 5.6rem 1.5rem 0; }
+.page-intro--curto h1 { font-size: clamp(1.6rem, 3vw, 2.2rem); }
+.page-intro--curto + .page-body { padding-top: .2rem; padding-bottom: 0; text-align: center; max-width: 1160px; }
+.page-intro--curto + .page-body h2 { margin-top: .4rem; }
+
+/* a grade de retratos ocupa a altura toda (sem o alinhamento inferior do topo comum) */
+.topo--grade { align-items: stretch; }
+
+/* celular estreito: os dois botões lado a lado, sobra mais foto */
+@media (max-width: 400px) {
+  .topo-botoes .cta-whatsapp, .topo-botoes .btn-outline { padding: .85rem .4rem; font-size: .68rem; letter-spacing: .03em; }
+  .topo-botoes { gap: .5rem; }
+}
+@media (max-width: 400px) and (max-height: 700px) {
+  .topo-sub, .topo-clientes { display: none; }
+}
+
+@media (max-width: 900px) { .topo-texto { width: 100%; } }
+
+@media (max-width: 1150px) { .nav-logo { position: relative; z-index: 501; } }

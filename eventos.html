@@ -8,12 +8,23 @@ service_type: Cobertura de eventos corporativos
 redirect_from:
   - /portfolio/comercial/945991-inauguracao-cocktail-de-lancamento-da-moto-madeira/
   - /gallery/40214-evento_corporativo_rj/
+topo:
+  h1: "Cobertura de eventos corporativos"
+  texto: "Fotografia e vídeo para lançamentos, congressos e confraternizações no Rio de Janeiro."
+  foto: "/assets/img/eventos/cobertura-evento-corporativo-plateia-rio-de-janeiro"
+  pos: "50% 60%"
+  pos_cel: "62% 50%"
+  alt: "Plateia lotada acompanhando um evento corporativo"
+  botao: "Pedir orçamento"
+  mensagem: "Olá, vim pelo site da Cofy Film e gostaria de um orçamento para cobertura de evento."
+  botao2: "Ver fotos"
+  link2: "#fotos"
 ---
 
-<div class="page-intro">
-  <p class="eyebrow">05 · Serviços</p>
-  <h1>Cobertura de eventos corporativos</h1>
-  <p class="subheadline">Fotografia e vídeo pra lançamentos, congressos e confraternizações.</p>
+{% include topo.html %}
+
+<div id="fotos" class="fotos">
+{% include gallery.html folder="eventos" %}
 </div>
 
 <div class="page-body">
@@ -24,8 +35,6 @@ redirect_from:
   <p>Fotógrafo de eventos e equipe de vídeo trabalhando juntos, sem depender de terceiros pra fechar a cobertura completa.</p>
 </div>
 
-{% include case-capa.html folder="eventos" %}
-{% include gallery.html folder="eventos" skip_capa=true %}
 
 <div class="cta-block">
   {% include whatsapp-cta.html text="Olá, vim pelo site da Cofy Film e gostaria de um orçamento para cobertura de evento." label="Solicitar orçamento para cobertura de evento" %}

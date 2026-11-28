@@ -1,0 +1,46 @@
+{% comment %}
+  Topo com foto na primeira tela (regra da casa: toda página abre com foto forte).
+  Dados no front matter da página, chave "topo":
+  foto (caminho sem .jpg) ou grade (lista), h1, frase, texto, pos, pos_cel, alt,
+  botao, mensagem, botao2, link2, clientes, simples (foto sem versões menores).
+  Com "frase", o h1 vira a linha pequena de cima; sem ela, o h1 é o título grande.
+{% endcomment %}
+{% assign t = page.topo %}
+<section class="topo{% if t.grade %} topo--grade{% endif %}">
+  {% if t.grade %}
+  <div class="topo-grade">
+    {% for foto in t.grade %}
+    {% assign partes = foto | split: '/' %}
+    <picture>
+      <source type="image/avif" srcset="{{ foto | append: '-480.avif' | relative_url }} 480w, {{ foto | append: '-800.avif' | relative_url }} 800w" sizes="(max-width: 900px) 34vw, 19vw">
+      <source type="image/webp" srcset="{{ foto | append: '-480.webp' | relative_url }} 480w, {{ foto | append: '-800.webp' | relative_url }} 800w" sizes="(max-width: 900px) 34vw, 19vw">
+      <img src="{{ foto | append: '.jpg' | relative_url }}" alt="{{ site.data.img_alt[partes.last] | default: t.alt }}"{% if forloop.first %} fetchpriority="high"{% endif %}>
+    </picture>
+    {% endfor %}
+  </div>
+  {% else %}
+  <picture class="topo-foto">
+    {% unless t.simples %}
+    <source media="(min-width: 1300px)" srcset="{{ t.foto | append: '.jpg' | relative_url }}">
+    <source type="image/avif" srcset="{{ t.foto | append: '-800.avif' | relative_url }} 800w, {{ t.foto | append: '-1200.avif' | relative_url }} 1200w" sizes="(max-width: 700px) 280vw, 100vw">
+    <source type="image/webp" srcset="{{ t.foto | append: '-800.webp' | relative_url }} 800w, {{ t.foto | append: '-1200.webp' | relative_url }} 1200w" sizes="(max-width: 700px) 280vw, 100vw">
+    {% endunless %}
+    <img src="{{ t.foto | append: '.jpg' | relative_url }}" alt="{{ t.alt }}" fetchpriority="high" style="--pos: {{ t.pos | default: '50% 50%' }}; --pos-cel: {{ t.pos_cel | default: t.pos | default: '50% 50%' }}">
+  </picture>
+  <div class="topo-veu"></div>
+  {% endif %}
+  <div class="topo-texto">
+    {% if t.frase %}
+    <h1 class="topo-olho">{{ t.h1 }}</h1>
+    <p class="topo-titulo">{{ t.frase }}</p>
+    {% else %}
+    <h1 class="topo-titulo">{{ t.h1 }}</h1>
+    {% endif %}
+    {% if t.texto %}<p class="topo-sub">{{ t.texto }}</p>{% endif %}
+    <div class="topo-botoes">
+      {% include whatsapp-cta.html text=t.mensagem label=t.botao %}
+      {% if t.link2 %}<a class="btn-outline" href="{{ t.link2 | relative_url }}">{{ t.botao2 }}</a>{% endif %}
+    </div>
+    {% if t.clientes %}<p class="topo-clientes">{{ t.clientes }}</p>{% endif %}
+  </div>
+</section>

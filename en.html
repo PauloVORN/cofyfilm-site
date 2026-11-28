@@ -6,20 +6,28 @@ description: "Corporate photography and video in Rio de Janeiro: executive portr
 permalink: /en/
 alt_pt: /
 alt_en: /en/
+topo:
+  h1: "Corporate photography and video in Rio de Janeiro"
+  texto: "Executive portraits, industrial and architecture photography, corporate video and event coverage. Quotes in English."
+  foto: "/assets/img/industrial/fotografia-industrial-operadores-conferindo-documento-porto-rio-de-janeiro"
+  pos: "60% 40%"
+  pos_cel: "58% 50%"
+  alt: "Two port operators in orange coveralls reviewing a document"
+  botao: "Request a quote"
+  mensagem: "Hello, I found the Cofy Film website and would like a quote."
+  botao2: "See services"
+  link2: "#services"
+  clientes: "OLX · Reserva · NBA · Nortec · bioMérieux"
 ---
 
-<div class="page-intro">
-  <p class="eyebrow">English</p>
-  <h1>Corporate photography and video in Rio de Janeiro</h1>
-  <p class="subheadline">Executive portraits, industrial and architecture photography, corporate video and event coverage, for companies and organizers working in Rio.</p>
-</div>
+{% include topo.html %}
 
 <div class="page-body">
   <p>Cofy Film is a photo and video production company based in Rio de Janeiro, Brazil. Photographer and director Paulo H. Lima has worked in photography since 2001 and founded Cofy Film in 2014 to produce images for companies. Clients include OLX, Reserva, Nortec and the NBA.</p>
   <p>You can brief us in English, by WhatsApp or e-mail. Quotes are tailored to each project, per day or per project.</p>
 </div>
 
-<section class="services">
+<section class="services" id="services">
   <div class="services-header">
     <p class="eyebrow">Services</p>
     <h2>Five services. <em>One eye.</em></h2>
@@ -36,15 +44,15 @@ alt_en: /en/
         <p class="service-desc">CEOs, executives and teams, in a studio in the neighbourhood of your choice or at your office. Ready for your website, LinkedIn and press.</p>
       </div>
     </a>
-    <a class="service-card" href="{{ '/arquitetura/' | relative_url }}" hreflang="pt-BR">
+    <a class="service-card" href="{{ '/eventos/' | relative_url }}" hreflang="pt-BR">
       <div class="service-capa">
-        {% assign capa_src = '/assets/img/arquitetura/' | append: site.data.portfolio.arquitetura.capa %}
-        {% include service-capa.html src=capa_src alt="Architecture photography in Rio de Janeiro" %}
+        {% assign capa_src = '/assets/img/eventos/' | append: site.data.portfolio.eventos.capa %}
+        {% include service-capa.html src=capa_src alt="Corporate event coverage in Rio de Janeiro" %}
       </div>
       <div class="service-body">
         <p class="service-num">02</p>
-        <h3>Architecture</h3>
-        <p class="service-desc">Interiors, façades and real estate developments, with HDR when the light demands it.</p>
+        <h3>Event coverage</h3>
+        <p class="service-desc">Product launches, conferences, conventions, trade fairs and corporate parties. Photo, video or both, with photographer and video crew working together.</p>
       </div>
     </a>
     <a class="service-card" href="{{ '/industria/' | relative_url }}" hreflang="pt-BR">
@@ -68,15 +76,15 @@ alt_en: /en/
         <p class="service-desc">Shooting, leadership interviews, footage of facilities and aerial footage when the project calls for it.</p>
       </div>
     </a>
-    <a class="service-card" href="{{ '/eventos/' | relative_url }}" hreflang="pt-BR">
+    <a class="service-card" href="{{ '/arquitetura/' | relative_url }}" hreflang="pt-BR">
       <div class="service-capa">
-        {% assign capa_src = '/assets/img/eventos/' | append: site.data.portfolio.eventos.capa %}
-        {% include service-capa.html src=capa_src alt="Corporate event coverage in Rio de Janeiro" %}
+        {% assign capa_src = '/assets/img/arquitetura/' | append: site.data.portfolio.arquitetura.capa %}
+        {% include service-capa.html src=capa_src alt="Architecture photography in Rio de Janeiro" %}
       </div>
       <div class="service-body">
         <p class="service-num">05</p>
-        <h3>Event coverage</h3>
-        <p class="service-desc">Product launches, conferences, conventions, trade fairs and corporate parties. Photo, video or both, with photographer and video crew working together.</p>
+        <h3>Architecture</h3>
+        <p class="service-desc">Interiors, façades and real estate developments, with HDR when the light demands it.</p>
       </div>
     </a>
   </div>

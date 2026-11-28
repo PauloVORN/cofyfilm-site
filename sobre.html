@@ -6,13 +6,16 @@ permalink: /sobre/
 image: /assets/img/equipe_cofyfilm.jpg
 redirect_from:
   - /about/
+topo:
+  h1: "Sobre a Cofy Film"
+  texto: "Fotografia desde 2001. Produtora desde 2014."
+  foto: "/assets/img/equipe_cofyfilm"
+  pos: "60% 50%"
+  alt: "Equipe da Cofy Film montando iluminação em um trabalho"
+  botao: "Falar com a Cofy Film"
 ---
 
-<div class="page-intro">
-  <p class="eyebrow">Sobre</p>
-  <h1>Sobre a Cofy Film</h1>
-  <p class="subheadline">Fotografia desde 2001. Produtora desde 2014.</p>
-</div>
+{% include topo.html %}
 
 <div class="page-body">
   <p>Me chamo Paulo Henrique Lima.</p>
@@ -23,11 +26,6 @@ redirect_from:
   <p>Vale para um retrato executivo, um vídeo institucional ou a documentação de uma operação industrial: material que represente a empresa com clareza e consistência.</p>
   <p>É isso que a Cofy Film faz.</p>
 </div>
-
-<figure class="sobre-foto">
-  <img src="{{ '/assets/img/equipe_cofyfilm.jpg' | relative_url }}" alt="Equipe da Cofy Film montando equipamento de iluminação em um job real" loading="lazy">
-  <figcaption>O time em campo, montando um job real</figcaption>
-</figure>
 
 {% include clientes.html %}
 
