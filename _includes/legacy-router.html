@@ -1,20 +1,16 @@
 <script>
-/* URLs do site antigo (album.php, /portfolio/..., /gallery/..., /blog, /post...)
-   são redirecionadas pro destino mais próximo. Só roda na página 404. */
+/* Endereços do site antigo que não têm redirecionamento próprio caem na página atual mais próxima.
+   Só roda na página 404. */
 (function () {
-  var p = location.pathname.toLowerCase();
-  var fashion = 'https://www.paulohlima.com.br/';
-  var corp = ['institucional','nortec','industria','empresa','fabrica','clinica','inaugura','nba','trofeu','corporativ'];
-  var t = null;
+  var p = decodeURIComponent(location.pathname).toLowerCase();
+  if (!/^\/(album\.php|post\.php|post|blog|verify|galler|gallery|galerias|portfolio2?|fotografo|shp)(\/|-|$)/.test(p)) return;
+  var t = '/portfolio/';
   if (/^\/(blog|post)/.test(p)) t = '/';
-  else if (/^\/(album\.php|verify\/|gallery|galler|portfolio2|portfolio\/(shooting|ensaio|teatro|trabalhos))/.test(p)) t = fashion;
-  else if (/^\/portfolio\/(videos|tag\/video|video)/.test(p)) {
-    t = corp.some(function (k) { return p.indexOf(k) > -1; })
-      ? '/institucional/'
-      : 'https://www.paulohlima.com.br/fashion-film/';
-  } else if (/^\/portfolio\//.test(p)) {
-    t = corp.some(function (k) { return p.indexOf(k) > -1; }) ? '/retratos-e-equipes/' : fashion;
-  }
-  if (t) location.replace(t);
+  else if (/video|film|drone|making|institucional/.test(p)) t = '/institucional/';
+  else if (/evento|inaugura|lancamento|feira|congresso|nba/.test(p)) t = '/eventos/';
+  else if (/decora|arquitet|lifestyle/.test(p)) t = '/arquitetura/';
+  else if (/industr|fabrica|nortec|obra/.test(p)) t = '/industria/';
+  else if (/gestante|retrato|profissional|corporativ|(^|[-_\/])book/.test(p)) t = '/retratos-e-equipes/';
+  location.replace(t + location.search);
 })();
 </script>

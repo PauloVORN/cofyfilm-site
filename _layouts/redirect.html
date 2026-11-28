@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <title>Cofy Film</title>
+  <link rel="canonical" href="{{ page.redirect.to }}">
+  <script>
+    (function () {
+      var destino = "{{ page.redirect.to }}";
+      var q = location.search;
+      var m = /(pinterest|pin\.it|instagram|facebook|linkedin)/i.exec(document.referrer);
+      if (m && q.indexOf('utm_') < 0) {
+        var origem = m[1].toLowerCase() === 'pin.it' ? 'pinterest' : m[1].toLowerCase();
+        q += (q ? '&' : '?') + 'utm_source=' + origem + '&utm_medium=social&utm_campaign=link-antigo';
+      }
+      location.replace(destino + q);
+    })();
+  </script>
+  <meta http-equiv="refresh" content="0; url={{ page.redirect.to }}">
+</head>
+<body>
+  <p><a href="{{ page.redirect.to }}">Continuar para a Cofy Film</a></p>
+</body>
+</html>

@@ -12,6 +12,19 @@
 {% assign gallery_path = '/assets/img/' | append: folder | append: '/' %}
 {% assign photos = site.static_files | where_exp: "file", "file.path contains gallery_path" | where_exp: "file", "file.extname == '.jpg'" | sort: "path" %}
 {% assign case = site.data.portfolio[folder] %}
+{% comment %} Ordem definida em _data/img_ordem.yml; foto nova fora da lista vai para o fim. {% endcomment %}
+{% assign ordem = site.data.img_ordem[folder] %}
+{% if ordem %}
+  {% assign ordenadas = "" | split: "" %}
+  {% for nome in ordem %}
+    {% assign achadas = photos | where: "basename", nome %}
+    {% if achadas.size > 0 %}{% assign ordenadas = ordenadas | push: achadas[0] %}{% endif %}
+  {% endfor %}
+  {% for file in photos %}
+    {% unless ordem contains file.basename %}{% assign ordenadas = ordenadas | push: file %}{% endunless %}
+  {% endfor %}
+  {% assign photos = ordenadas %}
+{% endif %}
 {% if include.skip_capa and case %}
   {% assign capa_name = case.capa %}
   {% assign all = photos %}
@@ -27,7 +40,8 @@
 {% endif %}
 <div class="gallery">
   {% for photo in photos %}
-    {% assign alt_text = photo.basename | replace: '-', ' ' | capitalize %}
+    {% assign alt_padrao = photo.basename | replace: '-', ' ' | capitalize %}
+    {% assign alt_text = site.data.img_alt[photo.basename] | default: alt_padrao %}
     {% assign base = gallery_path | append: photo.basename %}
     {% assign dims = site.data.img_dimensions[photo.path] %}
     <a href="{{ photo.path | relative_url }}" class="gallery-item" data-lightbox>

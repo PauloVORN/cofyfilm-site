@@ -1,0 +1,12 @@
+---
+layout: null
+permalink: /sitemap-images.xml
+sitemap: false
+---
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+{% assign paginas = "retratos-e-equipes:retrato,arquitetura:arquitetura,industria:industrial,eventos:eventos" | split: "," %}{% for par in paginas %}{% assign p = par | split: ":" %}{% assign pasta = "/assets/img/" | append: p[1] | append: "/" %}  <url>
+    <loc>{{ site.url }}/{{ p[0] }}/</loc>{% assign fotos = site.static_files | where_exp: "f", "f.path contains pasta" | where_exp: "f", "f.extname == '.jpg'" %}{% for foto in fotos %}
+    <image:image><image:loc>{{ site.url }}{{ foto.path }}</image:loc></image:image>{% endfor %}
+  </url>
+{% endfor %}</urlset>

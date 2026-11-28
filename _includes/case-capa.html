@@ -12,7 +12,8 @@
   {% assign capa_path = capa_dir | append: case.capa %}
   {% assign capa_base = case.capa | split: '.' | first %}
   {% assign base = capa_dir | append: capa_base %}
-  {% assign alt_text = capa_base | replace: '-', ' ' | capitalize %}
+  {% assign alt_padrao = capa_base | replace: '-', ' ' | capitalize %}
+  {% assign alt_text = site.data.img_alt[capa_base] | default: alt_padrao %}
   {% assign dims = site.data.img_dimensions[capa_path] %}
   <a href="{{ capa_path | relative_url }}" data-lightbox style="cursor: zoom-in;">
     <picture>

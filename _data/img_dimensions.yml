@@ -1,5 +1,5 @@
 # Gerado por build-img-derivatives.sh — dimensoes dos originais (para width/height, CLS zero)
-"/assets/img/retrato/retrato-corporativo-executiva-blazer-amarelo-rio-de-janeiro.jpg":
+"/assets/img/retrato/retrato-corporativo-executivo-blazer-cinza-fundo-dourado-rio-de-janeiro.jpg":
   width: 1280
   height: 1920
 "/assets/img/retrato/retrato-corporativo-executiva-blazer-branco-rio-de-janeiro.jpg":
@@ -8,13 +8,13 @@
 "/assets/img/retrato/retrato-corporativo-executiva-elegante-estudio-rio-de-janeiro.jpg":
   width: 1788
   height: 1920
-"/assets/img/retrato/retrato-corporativo-executiva-leitura-estudio-rio-de-janeiro.jpg":
+"/assets/img/retrato/retrato-corporativo-executiva-jaleco-consultorio-rio-de-janeiro.jpg":
   width: 1280
   height: 1920
-"/assets/img/retrato/retrato-corporativo-executiva-oculos-fundo-neutro-rio-de-janeiro.jpg":
+"/assets/img/retrato/retrato-corporativo-executiva-com-livro-estudio-rio-de-janeiro.jpg":
   width: 1269
   height: 1920
-"/assets/img/retrato/retrato-corporativo-executiva-perfil-dramatico-rio-de-janeiro.jpg":
+"/assets/img/retrato/retrato-corporativo-executiva-blazer-amarelo-rio-de-janeiro.jpg":
   width: 1280
   height: 1920
 "/assets/img/retrato/retrato-corporativo-executiva-postura-poder-rio-de-janeiro.jpg":
@@ -35,13 +35,13 @@
 "/assets/img/retrato/retrato-corporativo-executivo-ambiente-industrial-rio-de-janeiro.jpg":
   width: 1920
   height: 1280
-"/assets/img/retrato/retrato-corporativo-executivo-blazer-cinza-rio-de-janeiro.jpg":
+"/assets/img/retrato/retrato-corporativo-executiva-oculos-camisa-escura-rio-de-janeiro.jpg":
   width: 1280
   height: 1920
 "/assets/img/retrato/retrato-corporativo-executivo-casual-tatuagem-rio-de-janeiro.jpg":
   width: 1280
   height: 1920
-"/assets/img/retrato/retrato-corporativo-executivo-dirigindo-carro-rio-de-janeiro.jpg":
+"/assets/img/retrato/retrato-corporativo-executiva-sorriso-mesa-rio-de-janeiro.jpg":
   width: 1280
   height: 1920
 "/assets/img/retrato/retrato-corporativo-executivo-jovem-oculos-preto-e-branco-rio-de-janeiro.jpg":
@@ -50,7 +50,7 @@
 "/assets/img/retrato/retrato-corporativo-executivo-jovem-terno-azul-rio-de-janeiro.jpg":
   width: 1280
   height: 1920
-"/assets/img/retrato/retrato-corporativo-executivo-pensativo-estudio-preto-e-branco-rio-de-janeiro.jpg":
+"/assets/img/retrato/retrato-corporativo-executivo-pensativo-estudio-fundo-escuro-rio-de-janeiro.jpg":
   width: 1280
   height: 1920
 "/assets/img/retrato/retrato-corporativo-executivo-pensativo-externa-preto-e-branco-rio-de-janeiro.jpg":
@@ -68,7 +68,7 @@
 "/assets/img/retrato/retrato-corporativo-executivo-terno-escuro-rio-de-janeiro.jpg":
   width: 1280
   height: 1920
-"/assets/img/retrato/retrato-corporativo-profissional-saude-rio-de-janeiro.jpg":
+"/assets/img/retrato/retrato-corporativo-executivo-ao-volante-carro-rio-de-janeiro.jpg":
   width: 1280
   height: 1920
 "/assets/img/retrato/retrato-corporativo-showroom-concessionaria-rio-de-janeiro.jpg":
@@ -107,7 +107,7 @@
 "/assets/img/arquitetura/fotografia-arquitetura-pergola-jardim-rio-de-janeiro.jpg":
   width: 1280
   height: 1920
-"/assets/img/arquitetura/fotografia-arquitetura-piscina-noturna-predio-rio-de-janeiro.jpg":
+"/assets/img/arquitetura/fotografia-arquitetura-piscina-area-externa-predio-rio-de-janeiro.jpg":
   width: 1920
   height: 1280
 "/assets/img/arquitetura/fotografia-arquitetura-recepcao-madeira-rio-de-janeiro.jpg":
@@ -128,16 +128,16 @@
 "/assets/img/industrial/fotografia-industrial-controle-qualidade-laboratorio-quimico-rio-de-janeiro.jpg":
   width: 1280
   height: 1920
-"/assets/img/industrial/fotografia-industrial-empilhadeira-movimentacao-carga-rio-de-janeiro.jpg":
+"/assets/img/industrial/fotografia-industrial-operador-guindaste-cabine-rio-de-janeiro.jpg":
   width: 1920
   height: 1280
-"/assets/img/industrial/fotografia-industrial-equipe-amarracao-embarcacao-rio-de-janeiro.jpg":
+"/assets/img/industrial/fotografia-industrial-operador-controle-remoto-guindaste-rio-de-janeiro.jpg":
   width: 1920
   height: 1280
 "/assets/img/industrial/fotografia-industrial-equipe-logistica-armazem-rio-de-janeiro.jpg":
   width: 1920
   height: 1280
-"/assets/img/industrial/fotografia-industrial-icamento-carga-guindaste-porto-rio-de-janeiro.jpg":
+"/assets/img/industrial/fotografia-industrial-operadores-conferindo-documento-porto-rio-de-janeiro.jpg":
   width: 1920
   height: 1280
 "/assets/img/industrial/fotografia-industrial-manipulacao-glovebox-laboratorio-rio-de-janeiro.jpg":
@@ -146,7 +146,7 @@
 "/assets/img/industrial/fotografia-industrial-manutencao-valvula-planta-quimica-rio-de-janeiro.jpg":
   width: 1280
   height: 1920
-"/assets/img/industrial/fotografia-industrial-operador-guindaste-cabine-rio-de-janeiro.jpg":
+"/assets/img/industrial/fotografia-industrial-icamento-carga-guindaste-porto-rio-de-janeiro.jpg":
   width: 1280
   height: 1920
 "/assets/img/industrial/fotografia-industrial-reator-quimico-tecnico-epi-rio-de-janeiro.jpg":
@@ -161,7 +161,7 @@
 "/assets/img/eventos/cobertura-evento-corporativo-apresentadores-lancamento-rio-de-janeiro.jpg":
   width: 1920
   height: 1280
-"/assets/img/eventos/cobertura-evento-corporativo-auditorio-lotado-rio-de-janeiro.jpg":
+"/assets/img/eventos/cobertura-evento-corporativo-duas-palestrantes-no-palco-rio-de-janeiro.jpg":
   width: 1920
   height: 1280
 "/assets/img/eventos/cobertura-evento-corporativo-demonstracao-produto-rio-de-janeiro.jpg":
@@ -170,7 +170,7 @@
 "/assets/img/eventos/cobertura-evento-corporativo-equipe-feira-internacional-rio-de-janeiro.jpg":
   width: 1920
   height: 1280
-"/assets/img/eventos/cobertura-evento-corporativo-estande-feira-rio-de-janeiro.jpg":
+"/assets/img/eventos/cobertura-evento-corporativo-palestrante-leitura-no-palco-rio-de-janeiro.jpg":
   width: 1920
   height: 1280
 "/assets/img/eventos/cobertura-evento-corporativo-grupo-congresso-vista-rio-de-janeiro.jpg":
@@ -182,7 +182,7 @@
 "/assets/img/eventos/cobertura-evento-corporativo-palco-apresentacao-rio-de-janeiro.jpg":
   width: 1920
   height: 1280
-"/assets/img/eventos/cobertura-evento-corporativo-palco-feira-saude-rio-de-janeiro.jpg":
+"/assets/img/eventos/cobertura-evento-corporativo-estande-feira-saude-rio-de-janeiro.jpg":
   width: 1280
   height: 1920
 "/assets/img/eventos/cobertura-evento-corporativo-palestrante-microfone-rio-de-janeiro.jpg":
