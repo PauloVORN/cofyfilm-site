@@ -39,7 +39,7 @@ defaults:
       path: ""
     values:
       layout: default
-      image: /assets/img/retrato/retrato-corporativo-executiva-blazer-amarelo-rio-de-janeiro.jpg
+      image: /assets/img/compartilhar/cofy-film-fotografia-corporativa.jpg
 
 exclude:
   - README.md
