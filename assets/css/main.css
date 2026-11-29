@@ -607,3 +607,14 @@ img{ user-select:none; -webkit-user-select:none; }
 /* botão de proposta no meio dos valores */
 .page-body .valores-botao { margin: 1.5rem 0 2.2rem; }
 .valores-botao .cta-whatsapp { display: inline-block; }
+
+/* faixa de preço para equipes, logo depois do topo */
+.faixa-grupo { display: flex; align-items: center; justify-content: space-between; gap: 2rem; max-width: 1100px; margin: 1.5rem auto; padding: 1.8rem 2rem; border-top: 1px solid var(--em); border-bottom: 1px solid var(--em); }
+.faixa-grupo p { margin: 0; }
+.faixa-grupo .faixa-titulo { font-size: 2rem; line-height: 1.15; margin-bottom: .4rem; color: var(--ch); }
+.faixa-grupo .faixa-titulo em { color: #E0A675; }
+.faixa-grupo .cta-whatsapp { flex: none; text-align: center; font-weight: 700; font-size: .78rem; padding: 1rem 1.6rem; }
+@media (max-width: 900px) {
+  .faixa-grupo { flex-direction: column; align-items: stretch; gap: 1.1rem; margin: 1rem 20px; padding: 1.4rem 0; }
+  .faixa-grupo .faixa-titulo { font-size: 1.65rem; }
+}
