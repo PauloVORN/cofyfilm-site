@@ -1,0 +1,34 @@
+{% comment %}
+  Faixa do Portfólio: 4 fotos alinhadas na mesma altura, sem cortar nenhuma
+  (a largura de cada uma acompanha a proporção). No celular vira 2 x 2.
+  Parâmetros: folder, titulo, link, chamada, nomes (opcional, nomes dos arquivos separados por vírgula).
+{% endcomment %}
+{% assign pasta = '/assets/img/' | append: include.folder | append: '/' %}
+{% if include.nomes %}
+  {% assign nomes = include.nomes | split: ',' %}
+{% else %}
+  {% assign nomes = site.data.img_ordem[include.folder] | slice: 0, 4 %}
+{% endif %}
+<section class="vitrine">
+  <div class="vitrine-topo">
+    <h2>{{ include.titulo }}</h2>
+    <a href="{{ include.link | relative_url }}">{{ include.chamada }} <span aria-hidden="true">&rarr;</span></a>
+  </div>
+  <div class="vitrine-linha">
+    <div class="vitrine-par">
+    {% for nome in nomes %}
+      {% if forloop.index == 3 %}</div><div class="vitrine-par">{% endif %}
+      {% assign base = pasta | append: nome %}
+      {% assign arquivo = base | append: '.jpg' %}
+      {% assign dims = site.data.img_dimensions[arquivo] %}
+      <a href="{{ arquivo | relative_url }}" class="vitrine-item" data-lightbox style="flex-grow: {{ dims.width | times: 1000 | divided_by: dims.height }}">
+        <picture>
+          <source type="image/avif" srcset="{{ base | append: '-480.avif' | relative_url }} 480w, {{ base | append: '-800.avif' | relative_url }} 800w, {{ base | append: '-1200.avif' | relative_url }} 1200w" sizes="(max-width: 700px) 50vw, 400px">
+          <source type="image/webp" srcset="{{ base | append: '-480.webp' | relative_url }} 480w, {{ base | append: '-800.webp' | relative_url }} 800w, {{ base | append: '-1200.webp' | relative_url }} 1200w" sizes="(max-width: 700px) 50vw, 400px">
+          <img src="{{ arquivo | relative_url }}" alt="{{ site.data.img_alt[nome] | default: include.titulo }}" width="{{ dims.width }}" height="{{ dims.height }}" {% unless include.primeira %}loading="lazy"{% endunless %}>
+        </picture>
+      </a>
+    {% endfor %}
+    </div>
+  </div>
+</section>

@@ -9,29 +9,15 @@ redirect_from:
   - /gallery/8716-fotografo-publicidade-rio-de-janeiro-rj/
 ---
 
-<div class="page-intro page-intro--curto">
+<div class="page-intro page-intro--curto page-intro--vitrine">
   <h1>Portfólio</h1>
+  <p>Um recorte do nosso trabalho no Rio de Janeiro. Toque em uma foto para ampliar.</p>
 </div>
 
-<div class="page-body">
-  <h2><a href="{{ '/retratos-e-equipes/' | relative_url }}">Retratos e Equipes</a></h2>
-</div>
-{% include gallery.html folder="retrato" limit=6 %}
-
-<div class="page-body">
-  <h2><a href="{{ '/arquitetura/' | relative_url }}">Arquitetura</a></h2>
-</div>
-{% include gallery.html folder="arquitetura" limit=6 %}
-
-<div class="page-body">
-  <h2><a href="{{ '/industria/' | relative_url }}">Indústria</a></h2>
-</div>
-{% include gallery.html folder="industrial" limit=6 %}
-
-<div class="page-body">
-  <h2><a href="{{ '/eventos/' | relative_url }}">Eventos</a></h2>
-</div>
-{% include gallery.html folder="eventos" limit=6 %}
+{% include vitrine.html folder="retrato" primeira=true titulo="Retratos e equipes" link="/retratos-e-equipes/" chamada="Ver todos os retratos" nomes="retrato-corporativo-executiva-blazer-amarelo-rio-de-janeiro,retrato-corporativo-executivo-blazer-cinza-fundo-dourado-rio-de-janeiro,retrato-corporativo-executiva-com-livro-estudio-rio-de-janeiro,retrato-corporativo-executiva-blazer-branco-rio-de-janeiro" %}
+{% include vitrine.html folder="industrial" titulo="Indústria" link="/industria/" chamada="Ver indústria" %}
+{% include vitrine.html folder="eventos" titulo="Eventos" link="/eventos/" chamada="Ver eventos" %}
+{% include vitrine.html folder="arquitetura" titulo="Arquitetura" link="/arquitetura/" chamada="Ver arquitetura" %}
 
 <div class="cta-block">
   {% include whatsapp-cta.html %}
