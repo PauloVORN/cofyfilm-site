@@ -603,3 +603,7 @@ img{ user-select:none; -webkit-user-select:none; }
 @media (max-width: 900px) { .topo-texto { width: 100%; } }
 
 @media (max-width: 1150px) { .nav-logo { position: relative; z-index: 501; } }
+
+/* botão de proposta no meio dos valores */
+.page-body .valores-botao { margin: 1.5rem 0 2.2rem; }
+.valores-botao .cta-whatsapp { display: inline-block; }
